@@ -1,1 +1,1 @@
-
+print("Telegram clock")
